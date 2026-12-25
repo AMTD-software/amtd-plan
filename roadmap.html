@@ -290,7 +290,7 @@ STYLE IS FROZEN. Content only.
 <script id="tracker-data" type="application/json">
 {
   "meta": {
-    "updated": "2026-11-11",
+    "updated": "2026-12-25",
     "version": "2.0",
     "changelog": [
       "2026-09-23 — v1 calendar created (dance-hall style; kept as roadmap-v1.html).",
@@ -350,7 +350,8 @@ STYLE IS FROZEN. Content only.
       "2026-10-19 — The owner-review rules are in review (PR 24): late comps and grace are tracked and flagged at 3, a card-problem member's pack is never spent silently, refunds end access, and everyone moves to a new price at their next billing date.",
       "2026-10-19 — The owner-review rules are merged (PR 24). Next: the Q39 hosted-bootstrap session, then the kiosk screens.",
       "2026-10-21 — Catch-up: weeks 1–3 marked done and week 4 active to match the calendar; the nightly add-up report is ticked (built and merged in PR 19); the Stripe-library blocker is closed (decided 2026-10-11).",
-      "2026-11-11 — The system is online in a practice copy (staging): every door check passes there, the nightly cleanup runs, and test-mode card payments reach it securely through the studio's own new Stripe account. The real copy (production) is set up and waiting for its first deploy. The Nov 8 and Nov 15 dates are moving; new dates will be set once the kiosk design is done. Next: staff logins, the kiosk and member app design, and paying in the app on your own phone (now part of the pilot)."
+      "2026-11-11 — The system is online in a practice copy (staging): every door check passes there, the nightly cleanup runs, and test-mode card payments reach it securely through the studio's own new Stripe account. The real copy (production) is set up and waiting for its first deploy. The Nov 8 and Nov 15 dates are moving; new dates will be set once the kiosk design is done. Next: staff logins, the kiosk and member app design, and paying in the app on your own phone (now part of the pilot).",
+      "2026-12-25 — Catch-up. The pilot ran live on Sunday, Dec 6. Since then: admin pages for owners, card payment at the door, ending memberships, a security pass on sign-in, and the look of every screen, all working in the practice copy. Next: a last round of tests, then the new version goes live, then the member app. Steps the live pilot replaced, such as the shadow Sunday, are off the list."
     ]
   },
   "mission": {
@@ -392,25 +393,19 @@ STYLE IS FROZEN. Content only.
       "id": "signoff",
       "date": "2026-10-04",
       "label": "Operating facts list sent to Luke M — his chance to call out anything that's off",
-      "status": "planned"
+      "status": "done"
     },
     {
       "id": "shadow",
       "date": "2026-11-08",
-      "label": "Shadow Sunday — system runs beside the paper sheet",
-      "status": "planned"
+      "label": "Shadow Sunday — replaced by the live pilot",
+      "status": "done"
     },
     {
       "id": "pilot",
-      "date": "2026-11-15",
-      "label": "Pilot Sunday — the tablet takes the door",
-      "status": "planned"
-    },
-    {
-      "id": "selfci",
       "date": "2026-12-06",
-      "label": "Self check-in on your own phone",
-      "status": "planned"
+      "label": "Pilot Sunday — the tablet takes the door",
+      "status": "done"
     }
   ],
   "phases": [
@@ -462,7 +457,7 @@ STYLE IS FROZEN. Content only.
       "id": "p1",
       "name": "Phase 1 — The Door",
       "window": "Sep 28 – Nov 15",
-      "status": "active",
+      "status": "done",
       "outcome": "Check-in and payments, end to end, live on Carly's tablet at a real Sunday Academy.",
       "weeks": [
         {
@@ -524,7 +519,7 @@ STYLE IS FROZEN. Content only.
             {
               "id": "w2d",
               "owner": "K",
-              "done": false,
+              "done": true,
               "text": "Brand kit and a clickable kiosk mockup at tablet size: colors, buttons, and the reusable cards the whole app will share"
             }
           ]
@@ -561,12 +556,6 @@ STYLE IS FROZEN. Content only.
               "text": "Stress test: a class pack can never be overspent, even under a rush",
               "owner": "K",
               "done": true
-            },
-            {
-              "id": "w3e",
-              "owner": "M",
-              "done": false,
-              "text": "Try the kiosk mockup with Carly and tell us what's confusing or missing"
             }
           ],
           "notes": "Build order: the payment plumbing on week 4's list is built first, because check-in depends on it. Weeks 3 and 4 finish together."
@@ -576,16 +565,10 @@ STYLE IS FROZEN. Content only.
           "n": 4,
           "start": "2026-10-19",
           "end": "2026-10-25",
-          "status": "active",
+          "status": "done",
           "title": "Taking money",
           "outcome": "Every way to pay works, and every night adds up.",
           "tasks": [
-            {
-              "id": "w4a",
-              "text": "Pay in the app on your own phone — drop-ins, class packs, and memberships — with Apple Pay and Google Pay (Stripe checkout behind it)",
-              "owner": "K",
-              "done": true
-            },
             {
               "id": "w4b",
               "text": "Payment confirmations made bulletproof: duplicates, refunds, and out-of-order messages",
@@ -613,7 +596,7 @@ STYLE IS FROZEN. Content only.
             {
               "id": "w4f",
               "owner": "M",
-              "done": false,
+              "done": true,
               "text": "Activate the Stripe account: legal business name, tax ID, and bank account (needed before live payments; hard deadline is week 7)"
             }
           ]
@@ -623,7 +606,7 @@ STYLE IS FROZEN. Content only.
           "n": 5,
           "start": "2026-10-26",
           "end": "2026-11-01",
-          "status": "planned",
+          "status": "done",
           "title": "Carly's kiosk",
           "outcome": "The booth, upgraded — on the actual Samsung tablet.",
           "tasks": [
@@ -631,34 +614,23 @@ STYLE IS FROZEN. Content only.
               "id": "w5a",
               "text": "Find anyone in two letters, add a walk-in, one-time waiver screen, flip the tablet to pay",
               "owner": "K",
-              "done": false
+              "done": true
             },
             {
               "id": "w5b",
               "text": "Live roster: who's in, who's paid, first-timers highlighted, Admit/Decline and comp buttons",
               "owner": "K",
-              "done": false
-            },
-            {
-              "id": "w5c",
-              "text": "Run a full pretend Sunday on the real tablet with Carly",
-              "owner": "C",
-              "done": false
-            },
-            {
-              "id": "w5d",
-              "owner": "M",
-              "done": false,
-              "text": "Check the venue Wi-Fi at the booth (a phone hotspot is the backup either way)"
+              "done": true
             }
-          ]
+          ],
+          "notes": "We went straight to the real pilot night instead of a pretend Sunday."
         },
         {
           "id": "w6",
           "n": 6,
           "start": "2026-11-02",
           "end": "2026-11-08",
-          "status": "planned",
+          "status": "slipped",
           "title": "Member app and shadow run",
           "outcome": "A real Sunday watches the system work — with the paper sheet still in charge.",
           "tasks": [
@@ -669,10 +641,16 @@ STYLE IS FROZEN. Content only.
               "done": false
             },
             {
+              "id": "w4a",
+              "text": "Pay in the app on your own phone — drop-ins, class packs, and memberships — with Apple Pay and Google Pay (Stripe checkout behind it)",
+              "owner": "K",
+              "done": false
+            },
+            {
               "id": "w6b",
               "text": "Admin view: member directory and tonight's counts",
               "owner": "K",
-              "done": false
+              "done": true
             },
             {
               "id": "w6c",
@@ -693,25 +671,20 @@ STYLE IS FROZEN. Content only.
               "done": false
             },
             {
-              "id": "w6e",
-              "text": "Shadow Sunday, Nov 8: the app runs beside the paper sheet and enforces nothing",
-              "owner": "M",
-              "done": false
-            },
-            {
               "id": "w6f",
               "owner": "M",
-              "done": false,
+              "done": true,
               "text": "Send the standing free-entry list and Carly's phone number for her staff login"
             }
-          ]
+          ],
+          "notes": "The admin view, hosting and the practice copy are done. The member app and database backups are still to come. The pilot ran live, without a shadow Sunday."
         },
         {
           "id": "w7",
           "n": 7,
           "start": "2026-11-09",
           "end": "2026-11-15",
-          "status": "planned",
+          "status": "done",
           "title": "Launch week",
           "outcome": "Ask Me To Dance runs on the app.",
           "tasks": [
@@ -719,25 +692,25 @@ STYLE IS FROZEN. Content only.
               "id": "w7a",
               "text": "Fix everything the shadow run surfaced",
               "owner": "K",
-              "done": false
+              "done": true
             },
             {
               "id": "w7b",
               "text": "Switch Stripe to live payments, with a security re-check",
               "owner": "K",
-              "done": false
+              "done": true
             },
             {
               "id": "w7c",
-              "text": "Load real events, the free-entry list, and the waiver text with Luke M's edits",
+              "text": "Load real events, the free-entry list, and the waiver text",
               "owner": "M",
-              "done": false
+              "done": true
             },
             {
               "id": "w7d",
-              "text": "Pilot Sunday, Nov 15: kiosk first, Carly driving, paper in the drawer",
+              "text": "Pilot Sunday, Dec 6: kiosk first, paper in the drawer",
               "owner": "M",
-              "done": false
+              "done": true
             }
           ]
         }
@@ -755,7 +728,7 @@ STYLE IS FROZEN. Content only.
           "n": 8,
           "start": "2026-11-16",
           "end": "2026-11-22",
-          "status": "planned",
+          "status": "slipped",
           "title": "Stabilize I",
           "outcome": "A system earning trust.",
           "notes": "Built-in buffer: if launch slips a week, the pilot lands here instead.",
@@ -765,12 +738,6 @@ STYLE IS FROZEN. Content only.
               "text": "Bug fixes only; the nightly report watched every day",
               "owner": "K",
               "done": false
-            },
-            {
-              "id": "w8b",
-              "text": "Stable Sunday #1, Nov 22",
-              "owner": "M",
-              "done": false
             }
           ]
         },
@@ -779,7 +746,7 @@ STYLE IS FROZEN. Content only.
           "n": 9,
           "start": "2026-11-23",
           "end": "2026-11-29",
-          "status": "planned",
+          "status": "slipped",
           "title": "Stabilize II (Thanksgiving)",
           "outcome": "Two smooth Sundays on the record.",
           "tasks": [
@@ -787,12 +754,6 @@ STYLE IS FROZEN. Content only.
               "id": "w9a",
               "text": "Light week by design; fixes only",
               "owner": "K",
-              "done": false
-            },
-            {
-              "id": "w9b",
-              "text": "Stable Sunday #2, Nov 29 — unlocks self check-in",
-              "owner": "M",
               "done": false
             }
           ]
@@ -802,7 +763,7 @@ STYLE IS FROZEN. Content only.
           "n": 10,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "status": "planned",
+          "status": "slipped",
           "title": "Self check-in",
           "outcome": "A door that works even when Carly's dancing.",
           "tasks": [
@@ -820,7 +781,7 @@ STYLE IS FROZEN. Content only.
             },
             {
               "id": "w10c",
-              "text": "Live for Sunday, Dec 6",
+              "text": "Self check-in live for a Sunday (new date to come)",
               "owner": "M",
               "done": false
             }
@@ -830,17 +791,17 @@ STYLE IS FROZEN. Content only.
     },
     {
       "id": "p2",
-      "name": "Phase 2 opens — stores and community",
+      "name": "Now — the full kiosk and admin go live",
       "window": "Dec 7 – Jan 3",
-      "status": "planned",
-      "outcome": "On the app stores, texts on autopilot, and the first community features — at honest holiday speed.",
+      "status": "active",
+      "outcome": "Owners run the studio from the admin pages, and dancers pay by card at the door.",
       "weeks": [
         {
           "id": "w11",
           "n": 11,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "status": "planned",
+          "status": "slipped",
           "title": "App stores and reminders",
           "outcome": "AMTD on Google Play; reminder texts on autopilot.",
           "tasks": [
@@ -869,7 +830,7 @@ STYLE IS FROZEN. Content only.
           "n": 12,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "status": "planned",
+          "status": "slipped",
           "title": "Community, first pieces",
           "outcome": "The community layer taking shape.",
           "notes": "Reduced speed expected over the holidays; anything unfinished rolls into January.",
@@ -893,34 +854,76 @@ STYLE IS FROZEN. Content only.
           "n": 13,
           "start": "2026-12-21",
           "end": "2027-01-03",
-          "status": "planned",
-          "title": "Holiday buffer and review",
-          "outcome": "A stable system and a rested developer.",
+          "status": "active",
+          "title": "Getting ready to go live",
+          "outcome": "The kiosk and the admin pages, tested end to end and ready for real nights.",
           "tasks": [
             {
-              "id": "w13a",
-              "text": "Fixes and watching the numbers only",
+              "id": "w13d",
+              "text": "Admin pages for owners: nights, people, staff, prices, refunds, and settings",
+              "owner": "K",
+              "done": true
+            },
+            {
+              "id": "w13e",
+              "text": "Card payment at the door: scan a code, pay on your own phone",
+              "owner": "K",
+              "done": true
+            },
+            {
+              "id": "w13f",
+              "text": "End a membership in the app, and the card payments stop too",
+              "owner": "K",
+              "done": true
+            },
+            {
+              "id": "w13g",
+              "text": "Security pass on staff sign-in",
+              "owner": "K",
+              "done": true
+            },
+            {
+              "id": "w13h",
+              "text": "Every screen designed, the member app included",
+              "owner": "K",
+              "done": true
+            },
+            {
+              "id": "w13i",
+              "text": "Test everything once more on the practice copy",
               "owner": "K",
               "done": false
             },
             {
-              "id": "w13b",
-              "text": "Year-in-review together after seven live Sundays",
+              "id": "w13j",
+              "text": "Try the practice copy yourself: open a night, check people in, look around",
               "owner": "M",
               "done": false
             },
             {
-              "id": "w13c",
-              "text": "Refresh this tracker for 2027",
+              "id": "w13k",
+              "text": "Put the new version live, on a day with no class",
+              "owner": "K",
+              "done": false
+            },
+            {
+              "id": "w13l",
+              "text": "Turn on daily database backups",
               "owner": "K",
               "done": false
             }
-          ]
+          ],
+          "notes": "The member app comes next: signing in, passes, and buying from your own phone."
         }
       ]
     }
   ],
   "horizon": [
+    {
+      "window": "Next, after go-live",
+      "name": "The member app",
+      "text": "Sign in with an emailed code, see your passes and visits, sign the waiver, and buy from your own phone. Self check-in follows."
+    },
     {
       "window": "Jan – Feb 2027",
       "name": "Phase 2 complete — the community's home",
@@ -952,7 +955,7 @@ STYLE IS FROZEN. Content only.
     ],
     "repo": "AMTD-software/amtd-platform",
     "spec": "docs/specs/phase-0-schema.md",
-    "next": null,
+    "next": "Production go-live, then member sign-in",
     "blockers": [
       {
         "id": "X1",
@@ -1544,7 +1547,7 @@ STYLE IS FROZEN. Content only.
           "tasks": [
             "w2d"
           ],
-          "status": "in_progress"
+          "status": "done"
         },
         {
           "id": "U02",
@@ -1553,7 +1556,7 @@ STYLE IS FROZEN. Content only.
             "w2d",
             "w3e"
           ],
-          "status": "in_progress"
+          "status": "done"
         },
         {
           "id": "U03",
@@ -1561,7 +1564,7 @@ STYLE IS FROZEN. Content only.
           "tasks": [
             "w5a"
           ],
-          "status": "todo"
+          "status": "done"
         },
         {
           "id": "U04",
@@ -1569,7 +1572,7 @@ STYLE IS FROZEN. Content only.
           "tasks": [
             "w6a"
           ],
-          "status": "todo"
+          "status": "done"
         }
       ]
     },
@@ -1579,11 +1582,6 @@ STYLE IS FROZEN. Content only.
         "id": "Q-DB-EXPLAINER",
         "when": "after migration 0014 (B25) merges",
         "what": "An artifact for Luke K that explains how the Supabase database system works, for someone with beginner-to-intermediate database and Supabase experience. Asked 2026-10-03."
-      },
-      {
-        "id": "Q39-HOSTED-BOOTSTRAP",
-        "when": "its own session before the first live Sunday",
-        "what": "Plan and rehearse how the seed and the first admin-owner reach the hosted Supabase database exactly once (who runs it, from where, with which credentials, how to verify), and write it into RUNBOOK.md. Asked 2026-10-19."
       }
     ]
   }
